@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoPrime | Carros para você e sua empresa</title>
+    <meta
+      name="description"
+      content="Encontre o carro ideal com condições exclusivas para pessoa física e frotas empresariais."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#">AUTOPRIME</a>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#modelos">Modelos</a>
+          <a href="#album">Álbum</a>
+          <a href="#vantagens">Vantagens</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="btn btn-outline" href="#contato">Falar no WhatsApp</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="kicker">Concessionária Premium</span>
+            <h1>
+              Dirija o carro ideal para seu estilo de vida e seus negócios
+            </h1>
+            <p>
+              Ofertas especiais em veículos novos e seminovos com aprovação rápida,
+              garantia estendida e suporte completo no pós-venda.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#modelos">Ver modelos</a>
+              <a class="btn btn-ghost" href="#contato">Simular financiamento</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <h2>Atendimento personalizado</h2>
+            <ul>
+              <li>Entrada facilitada e parcelas sob medida</li>
+              <li>Avaliação do seu usado na troca</li>
+              <li>Entrega expressa em todo o Brasil</li>
+            </ul>
+            <a class="btn btn-primary block" href="#contato">Receber proposta</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-offers">
+        <div class="container split-grid">
+          <article class="offer-card">
+            <h3>Para você</h3>
+            <p>
+              SUVs, sedans e hatchs com condições exclusivas para pessoa física,
+              bônus na troca e documentação simplificada.
+            </p>
+            <a href="#contato">Conhecer ofertas</a>
+          </article>
+
+          <article class="offer-card">
+            <h3>Para empresas</h3>
+            <p>
+              Soluções para frotas corporativas com descontos progressivos,
+              manutenção programada e gestão inteligente dos veículos.
+            </p>
+            <a href="#contato">Falar com consultor</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="vantagens" class="benefits">
+        <div class="container">
+          <h2>Vantagens de comprar com a AutoPrime</h2>
+          <div class="benefits-grid">
+            <article>
+              <h3>Financiamento ágil</h3>
+              <p>Resposta de crédito em minutos com as maiores financeiras.</p>
+            </article>
+            <article>
+              <h3>Procedência garantida</h3>
+              <p>Laudo cautelar e histórico completo em todos os seminovos.</p>
+            </article>
+            <article>
+              <h3>Pós-venda completo</h3>
+              <p>Revisões, peças originais e suporte especializado.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="modelos" class="inventory">
+        <div class="container">
+          <h2>Modelos em destaque</h2>
+          <div class="cars-grid">
+            <article class="car-card">
+              <div class="car-image" aria-hidden="true">SUV 2025</div>
+              <div class="car-info">
+                <h3>AutoPrime X1 Turbo</h3>
+                <p>1.6 Turbo • Automático • 0 km</p>
+                <strong>A partir de R$ 149.900</strong>
+              </div>
+            </article>
+
+            <article class="car-card">
+              <div class="car-image" aria-hidden="true">SEDAN 2024</div>
+              <div class="car-info">
+                <h3>AutoPrime S7 Hybrid</h3>
+                <p>Híbrido • Câmbio CVT • 0 km</p>
+                <strong>A partir de R$ 179.900</strong>
+              </div>
+            </article>
+
+            <article class="car-card">
+              <div class="car-image" aria-hidden="true">HATCH 2023</div>
+              <div class="car-info">
+                <h3>AutoPrime City Max</h3>
+                <p>1.0 Turbo • Automático • Seminovo</p>
+                <strong>A partir de R$ 92.900</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="album" class="album">
+        <div class="container">
+          <h2>Álbum de carros por categoria</h2>
+
+          <div class="album-list">
+            <article class="album-cover" data-album="hatch">
+              <div class="album-photo hatch-1" role="img" aria-label="Capa do álbum Hatch"></div>
+              <div class="album-cover-info">
+                <h3>Hatch</h3>
+                <p>3 fotos fictícias</p>
+                <button class="btn btn-ghost album-open" type="button">Abrir álbum</button>
+              </div>
+            </article>
+
+            <article class="album-cover" data-album="sedan">
+                <div class="album-photo sedan-real" role="img" aria-label="Capa do álbum Sedan"></div>
+              <div class="album-cover-info">
+                <h3>Sedan</h3>
+                <p>3 fotos fictícias</p>
+                <button class="btn btn-ghost album-open" type="button">Abrir álbum</button>
+              </div>
+            </article>
+
+            <article class="album-cover" data-album="suv">
+              <div class="album-photo suv-1" role="img" aria-label="Capa do álbum SUV"></div>
+              <div class="album-cover-info">
+                <h3>SUV</h3>
+                <p>3 fotos fictícias</p>
+                <button class="btn btn-ghost album-open" type="button">Abrir álbum</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="album-modal" id="albumModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="albumModalTitle">
+        <div class="album-modal-content">
+          <button class="album-close" id="albumClose" type="button" aria-label="Fechar álbum">×</button>
+          <h3 id="albumModalTitle">Álbum</h3>
+          <div class="album-slide" id="albumSlide" role="img" aria-label="Imagem do álbum"></div>
+          <p class="album-slide-caption" id="albumSlideCaption"></p>
+          <div class="album-controls">
+            <button class="btn btn-ghost" id="albumPrev" type="button">Anterior</button>
+            <span id="albumCounter">1 / 3</span>
+            <button class="btn btn-ghost" id="albumNext" type="button">Próxima</button>
+          </div>
+        </div>
+      </div>
+
+      <section id="depoimentos" class="testimonials">
+        <div class="container">
+          <h2>Clientes que aceleraram com a AutoPrime</h2>
+          <div class="testimonials-grid">
+            <blockquote>
+              “Atendimento impecável e processo rápido. Saí de carro novo em 48h.”
+              <cite>— Mariana S.</cite>
+            </blockquote>
+            <blockquote>
+              “Fechamos nossa frota com economia real e suporte técnico excelente.”
+              <cite>— Grupo Nexo</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="cta">
+        <div class="container cta-wrap">
+          <div>
+            <h2>Pronto para escolher seu próximo carro?</h2>
+            <p>
+              Fale agora com um especialista e receba uma proposta personalizada.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="#">Chamar no WhatsApp</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 AutoPrime. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
